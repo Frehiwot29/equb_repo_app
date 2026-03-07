@@ -1,0 +1,32 @@
+
+import { Link } from "react-router-dom";
+export default function NavBar() {
+  return (
+    <div>
+      <nav className="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div className="container-fluid">
+          <Link className="btn btn-outline-light" to="/sideEkubMember">
+            ዕቁብ
+          </Link>
+          <button
+            className="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span className="navbar-toggler-icon"></span>
+          </button>
+          <Link className="btn btn-outline-light" to="/listEkubMember">
+            ዕቁብ አባላት
+          </Link>
+          <Link className="btn btn-outline-light" to="/addEkubMember">
+            Add አባላት
+          </Link>
+        </div>
+      </nav>
+    </div>
+  );
+}
