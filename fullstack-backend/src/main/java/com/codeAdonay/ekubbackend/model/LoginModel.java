@@ -1,6 +1,6 @@
 package com.codeAdonay.ekubbackend.model;
 
-import javax.persistence.*;
+import jakarta.persistence.*;
 
 @Entity
 @Table(name = "login")
