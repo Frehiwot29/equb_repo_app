@@ -20,7 +20,7 @@ export default function NavBar() {
             <span className="navbar-toggler-icon"></span>
           </button>
           <Link className="btn btn-outline-light" to="/listEkubMember">
-            ዕቁብ አባላት
+            01 ዕቁብ አባላት
           </Link>
           <Link className="btn btn-outline-light" to="/addEkubMember">
             Add አባላት

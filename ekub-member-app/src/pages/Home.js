@@ -23,7 +23,7 @@ export default function Home() {
   console.log(ekubUsers.data)
   return (
     <div className="container">
-      <strong><h2>List of ዕቁብ </h2></strong>
+      <strong><h2>01-ዕቁብ-አባላት</h2></strong>
       <div className="py-4">
         <table className="table border shadow">
           <thead>
