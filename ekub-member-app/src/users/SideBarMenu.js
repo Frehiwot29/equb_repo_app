@@ -15,7 +15,7 @@ function SideBar() {
             </Link>
 
             <ul className="nav nav-pills flex-column">
-              {/* <li class="nav-item text-white fs-4">
+              <li class="nav-item text-white fs-4">
                 <Link class="nav-link  text-white fs-5" aria-current="page" to={"/"}>
                   <i className="bi bi-spreedometer2"></i>
                   <span className="ms-2">Member</span>
@@ -31,15 +31,15 @@ function SideBar() {
               <li class="nav-item text-white fs-4">
                 <Link class="nav-link  text-white fs-5" aria-current="page" to={"/AddEkubMember"}>
                   <i className="bi bi-table"></i>
-                  <span className="ms-2">Add New Ekub Member</span>
+                  <span className="ms-2">Add  Member</span>
                 </Link>
               </li>
               <li class="nav-item text-white fs-4">
                 <Link class="nav-link  text-white fs-5" aria-current="page">
                   <i className="bi bi-table"></i>
-                  <span className="ms-2">Payed</span>
+                  <span className="ms-2">Paid</span>
                 </Link>
-              </li> */}
+              </li>
             </ul>
           </div>
         </div>
